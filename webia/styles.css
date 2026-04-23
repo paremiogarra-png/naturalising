@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #ffe5e5;
+}
+
+/* Modelo de cajas */
+header, nav, main, footer {
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #333;
+}
+
+/* Menú horizontal */
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+/* Pseudoclases */
+.menu li a:hover {
+    background-color: black;
+    color: white;
+}
+
+.menu li a:active {
+    background-color: gray;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: #ddd;
+}
+
+/* Botón */
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: lightblue;
+}
